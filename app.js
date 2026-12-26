@@ -3,26 +3,34 @@ const el = (tag, props = {}, ...kids) => { const n = Object.assign(document.crea
 
 /* Lưu tiến độ trên trình duyệt */
 const KEY = "vedecor";
-const blank = () => ({ weeks: {}, dossier: {}, score: {} });
+const blank = () => ({ weeks: {}, dossier: {}, score: {}, extra: {} });
 let state = blank();
 try { state = { ...state, ...JSON.parse(localStorage.getItem(KEY) || "{}") }; } catch {}
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch {} };
+
+/* Một dòng bài học: ô tick, tên bài, bài tập, hình mẫu */
+function item({ id, no, what, out, sample, label, done, name, set }) {
+  const box = el("input", { type: "checkbox", checked: !!done });
+  box.setAttribute("aria-label", `${name}: ${what}`);
+  box.onchange = () => set(box.checked);
+  const li = el("li", { id }, el("span", { className: "no", textContent: no }),
+    el("label", {}, box, el("span", { className: "what", textContent: what }), el("span", { className: "out", textContent: out })));
+  if (SAMPLES[sample]) {
+    const sum = el("summary", { textContent: label }), body = el("div"), d = el("details", { className: "sample" }, sum, body);
+    d.ontoggle = () => { sum.textContent = d.open ? "Ẩn hình" : label; if (d.open && !body.innerHTML) body.innerHTML = renderSample(sample); };
+    li.append(d);
+  }
+  return li;
+}
 
 /* Giáo trình */
 let w = 0;
 STAGES.forEach((s, i) => {
   const list = el("ol", { className: "weeks" }), group = el("div");
   s.weeks.forEach(([what, out]) => {
-    const n = ++w, box = el("input", { type: "checkbox", checked: !!state.weeks[n] });
-    box.setAttribute("aria-label", `Xong tuần ${n}: ${what}`);
-    box.onchange = () => { box.checked ? state.weeks[n] = 1 : delete state.weeks[n]; save(); progress(); };
-    list.append(el("li", { id: "tuan-" + n }, el("span", { className: "no", textContent: n }),
-      el("label", {}, box, el("span", { className: "what", textContent: what }), el("span", { className: "out", textContent: out }))));
-    if (SAMPLES[n]) {
-      const d = el("details", { className: "sample" }, el("summary", { textContent: "Xem mẫu vẽ" })), body = el("div");
-      d.ontoggle = () => { if (d.open && !body.innerHTML) body.innerHTML = renderSample(n); };
-      d.append(body); list.lastChild.append(d);
-    }
+    const n = ++w;
+    list.append(item({ id: "tuan-" + n, no: n, what, out, sample: n, label: "Xem mẫu vẽ", done: state.weeks[n], name: "Xong tuần " + n,
+      set: on => { on ? state.weeks[n] = 1 : delete state.weeks[n]; save(); progress(); } }));
     const a = el("a", { href: "#tuan-" + n, textContent: n }); a.dataset.n = n; group.append(a);
   });
   $("cells").append(group);
@@ -55,6 +63,14 @@ progress();
   const now = document.querySelector("#cells .next"), d = now && document.querySelector(`#tuan-${now.dataset.n} details`);
   if (d) d.open = true;
 }
+
+/* Học sketch và học màu nước */
+for (const [key, lessons] of Object.entries(EXTRA)) lessons.forEach(([what, out], i) => {
+  const k = key + (i + 1);
+  $(key).append(item({ id: k, no: i + 1, what, out, sample: k, label: "Xem cách vẽ", done: state.extra[k], name: "Xong bài " + (i + 1),
+    set: on => { on ? state.extra[k] = 1 : delete state.extra[k]; save(); } }));
+});
+["sketch1", "nuoc1"].forEach(id => $(id).querySelector("details").open = true);
 
 /* Chấm bài */
 CRITERIA.forEach(([name, ok], i) => {

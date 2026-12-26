@@ -98,7 +98,6 @@ footer :focus-visible{outline-color:#fff}
 .sample{margin:-.2rem 0 1rem 2.5rem}
 .sample summary{display:inline-block;color:var(--ink);text-decoration:underline;text-underline-offset:.2em;cursor:pointer;padding:.5rem 0;list-style:none}
 .sample summary::-webkit-details-marker{display:none}
-.sample[open] summary{font-size:0}.sample[open] summary::after{content:"Ẩn mẫu vẽ";font-size:1.0625rem}
 .sample h4{margin:1rem 0 .5rem}
 .demo{list-style:none;padding:0;margin:0 0 1.6rem;display:grid;grid-template-columns:repeat(auto-fill,minmax(13rem,1fr));gap:1.2rem 1rem}
 .weeks .demo li{border:0;position:static}
@@ -113,3 +112,9 @@ footer :focus-visible{outline-color:#fff}
 .demo .hy *{stroke:var(--red);stroke-width:3.4;stroke-linecap:square}
 .demo text{fill:var(--text);stroke:none;font:600 9.5px "Be Vietnam Pro",sans-serif}
 @media(max-width:600px){.sample{margin-left:0}.demo{grid-template-columns:1fr 1fr;gap:1rem .7rem}.demo p{font-size:.875rem}}
+.demo .wash *{stroke:none}
+.demo .wash{mix-blend-mode:multiply}
+.demo .brush{fill:none;stroke-linecap:round;mix-blend-mode:multiply}
+.demo .pencil{stroke:#8b8798;stroke-width:1}
+.demo .hot{stroke:var(--red)}
+.dims+.result{margin-top:1.6rem}

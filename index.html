@@ -17,7 +17,7 @@
     <p>36 tuần, mỗi tuần 3 đến 4 giờ. Bắt đầu từ một đường thẳng, kết thúc bằng hồ sơ decor trọn gói cho đám cưới 50 khách.</p>
     <a class="btn" id="resume" href="#giao-trinh">Học tuần 1</a>
   </div>
-  <nav aria-label="Mục lục"><a href="#giao-trinh">Giáo trình</a><a href="#cham-bai">Chấm bài</a><a href="#kich-thuoc">Kích thước</a><a href="#nguon">Nguồn miễn phí</a></nav>
+  <nav aria-label="Mục lục"><a href="#giao-trinh">Giáo trình</a><a href="#hoc-sketch">Học sketch</a><a href="#hoc-mau-nuoc">Học màu nước</a><a href="#cham-bai">Chấm bài</a><a href="#kich-thuoc">Kích thước</a><a href="#nguon">Nguồn miễn phí</a></nav>
 </header>
 <main>
 <section class="lesson" aria-labelledby="l1">
@@ -43,6 +43,30 @@
   <p>Tuần nào có bài vẽ thì có nút "Xem mẫu vẽ". Nét tím là phần vẽ thêm ở bước đó, nét nhạt là phần đã vẽ, nét đỏ đứt là đường phụ sẽ xóa.</p>
   <div id="stages"></div>
   <noscript><p>Trang cần JavaScript để hiện giáo trình.</p></noscript>
+</section>
+<section id="hoc-sketch" class="sheet">
+  <h2>Học sketch</h2>
+  <p class="lead">Sketch là vẽ nhanh để nghĩ và để người khác hiểu ý bạn. Tám bài này học song song với tuần 1 đến 6, mỗi bài 20 đến 30 phút.</p>
+  <p>Chỉ cần bút chì 2B, một bút line và giấy rẻ để không tiếc tay. Đừng tẩy: nét sai cứ để đó, vẽ nét đúng đè lên.</p>
+  <div class="colhead"><span></span><span>Kỹ năng</span><span>Bài tập</span></div>
+  <ol class="weeks" id="sketch"></ol>
+  <p class="result"><b>Học xong khi: </b>bạn sketch được một backdrop dễ hiểu trong 5 phút, không dùng thước.</p>
+</section>
+<section id="hoc-mau-nuoc" class="sheet">
+  <h2>Học màu nước</h2>
+  <p class="lead">Màu nước đi từ nhạt đến đậm, và màu trắng chính là giấy. Bắt đầu sau tuần 6, hoặc khi đến tuần 11.</p>
+  <p>Mua ít nhưng đúng: giấy màu nước 300 g/m², cọ tròn số 8 và số 2, hai cốc nước, khăn giấy, hộp màu 12 ô. Giấy là thứ đáng tiền nhất, vì giấy mỏng sẽ cong và không cho màu loang.</p>
+  <div class="colhead"><span></span><span>Kỹ năng</span><span>Bài tập</span></div>
+  <ol class="weeks" id="nuoc"></ol>
+  <h3>Khi bị lỗi</h3>
+  <dl class="dims">
+    <div><dt>Màu xám đục</dt><dd>Trộn quá 3 màu, hoặc nước rửa cọ bẩn. Thay nước, trộn tối đa 2 đến 3 màu.</dd></div>
+    <div><dt>Viền loang như súp lơ</dt><dd>Chấm nước vào mảng đang khô dở. Đợi khô hẳn rồi mới sửa.</dd></div>
+    <div><dt>Màu lem sang nhau</dt><dd>Lớp trước chưa khô. Chạm mu bàn tay: giấy còn mát là còn ẩm.</dd></div>
+    <div><dt>Mất hết chỗ trắng</dt><dd>Khoanh nhẹ chỗ sáng nhất bằng bút chì trước khi tô.</dd></div>
+    <div><dt>Giấy cong</dt><dd>Dán 4 mép giấy xuống bảng bằng băng keo giấy, đợi khô mới gỡ.</dd></div>
+  </dl>
+  <p class="result"><b>Học xong khi: </b>bạn tô được một backdrop 3 lớp mà màu vẫn trong và còn chỗ trắng.</p>
 </section>
 <section id="cham-bai" class="exam">
   <h2>Tự chấm bài</h2>
@@ -79,6 +103,11 @@
 </section>
 </main>
 <footer><p>Tiến độ và điểm chỉ lưu trên trình duyệt này.</p><button id="reset" type="button">Xóa tiến độ</button></footer>
-<script src="data.js"></script><script src="samples.js"></script><script src="app.js"></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<filter id="wc" filterUnits="userSpaceOnUse" x="-60" y="-60" width="360" height="300"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4" result="a"/><feDisplacementMap in="SourceGraphic" in2="a" scale="8" result="s"/><feTurbulence type="fractalNoise" baseFrequency=".018" numOctaves="4" seed="9"/><feColorMatrix values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1.2 0 0 0 .22" result="m"/><feComposite in="s" in2="m" operator="in" result="body"/><feMorphology in="s" operator="erode" radius="1.1" result="i"/><feComposite in="s" in2="i" operator="out"/><feGaussianBlur stdDeviation=".5"/><feComponentTransfer result="edge"><feFuncA type="linear" slope=".55"/></feComponentTransfer><feMerge><feMergeNode in="body"/><feMergeNode in="edge"/></feMerge></filter>
+<filter id="wet" filterUnits="userSpaceOnUse" x="-60" y="-60" width="360" height="300"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="4" seed="7" result="a"/><feDisplacementMap in="SourceGraphic" in2="a" scale="26"/><feGaussianBlur stdDeviation="4.5"/></filter>
+<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9476f"/><stop offset="1" stop-color="#d9476f" stop-opacity=".06"/></linearGradient>
+</defs></svg>
+<script src="data.js"></script><script src="samples.js"></script><script src="extra.js"></script><script src="app.js"></script>
 </body>
 </html>

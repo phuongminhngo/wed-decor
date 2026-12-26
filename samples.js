@@ -272,7 +272,8 @@ S[25] = [{ t: "Mặt đứng cổng hoa có kích thước", s: [
   ["Khoanh vùng hoa và ghi kích thước từng vùng.", e(82, 52, 27, 17, LP, -50) + e(158, 137, 14, 20, LP, 15) + txt(196, 118, "Hoa 40 cm") + txt(98, 14, "Hoa 90 cm")],
   ["Chú thích vật liệu và cách cố định. Chân đế và đối trọng để thợ tính.", l(158, 80, 178, 66, "d") + txt(206, 64, "Khung sắt") + l(140, 150, 176, 160, "d") + txt(205, 163, "Đế nặng")]] }]; }
 
+window.PEN = { n, p, l, c, e, q, r, txt, rep, dot, bl, leaf, petal, cloth, seat, persp, W, PINK, ROSE, BUT, GR, RED, BLU, LIL, LP, WOOD };
 const steps = (n_) => S[n_].map(m => { let old = "";
-  return `<h4>${m.t}</h4><ol class="demo">` + m.s.map(([cap, svg, only], i) => { if (only) old = ""; const out = `<li><svg viewBox="0 0 240 180" role="img" aria-label="${m.t}, hình ${i + 1}"><g class="old">${old}</g><g>${svg}</g></svg><p>${cap}</p></li>`; old += svg; return out; }).join("") + "</ol>"; }).join("");
+  return `<h4>${m.t}</h4><ol class="demo">` + m.s.map(([cap, svg, only], i) => { if (only) old = ""; const out = `<li><svg viewBox="0 0 240 180" role="img" aria-label="${m.t}, hình ${i + 1}"><g class="${m.full ? "" : "old"}">${old}</g><g>${svg}</g></svg><p>${cap}</p></li>`; old += svg; return out; }).join("") + "</ol>"; }).join("");
 window.renderSample = steps;
 })();
