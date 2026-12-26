@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vở tập vẽ decor đám cưới</title>
+<meta name="description" content="Giáo trình 36 tuần tự học vẽ và làm decor đám cưới, từ nét đầu tiên đến hồ sơ trọn gói cho 50 khách.">
+<meta name="theme-color" content="#f7c6d3">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f7c6d3'/%3E%3Cpath d='M8 28V15a8 8 0 0 1 16 0v13' fill='none' stroke='%2343278f' stroke-width='3'/%3E%3Ccircle cx='16' cy='7' r='4' fill='%23d3202f'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#giao-trinh">Đến giáo trình</a>
+<header class="cover">
+  <div class="plate">
+    <h1>Vở tập vẽ decor đám cưới</h1>
+    <p>36 tuần, mỗi tuần 3 đến 4 giờ. Bắt đầu từ một đường thẳng, kết thúc bằng hồ sơ decor trọn gói cho đám cưới 50 khách.</p>
+    <a class="btn" id="resume" href="#giao-trinh">Học tuần 1</a>
+  </div>
+  <nav aria-label="Mục lục"><a href="#giao-trinh">Giáo trình</a><a href="#cham-bai">Chấm bài</a><a href="#kich-thuoc">Kích thước</a><a href="#nguon">Nguồn miễn phí</a></nav>
+</header>
+<main>
+<section class="lesson" aria-labelledby="l1">
+  <div class="lesson-text">
+    <h2 id="l1">Bài đầu tiên: kéo chấm đỏ</h2>
+    <p id="cap" aria-live="polite"></p>
+    <div class="steps" id="steps" role="group" aria-label="Các bước vẽ"></div>
+  </div>
+  <div class="paper"><svg id="room" viewBox="0 0 800 420" role="group" aria-label="Phòng tiệc cưới vẽ theo phối cảnh một điểm tụ"></svg></div>
+</section>
+<section id="giao-trinh" class="sheet">
+  <h2>Giáo trình</h2>
+  <p class="lead">Mỗi giai đoạn kết thúc bằng một sản phẩm. Làm đạt sản phẩm đó rồi mới sang giai đoạn sau, kể cả khi mất thêm vài tuần.</p>
+  <div class="progress"><p id="count"></p><div id="cells" class="cells"></div></div>
+  <h3>Một tuần học</h3>
+  <ol class="routine">
+    <li>Buổi 1, 60 phút: học kỹ thuật mới và vẽ theo mẫu.</li>
+    <li>Buổi 2, 60 phút: vẽ lại từ ảnh decor thật.</li>
+    <li>Buổi 3, 60 phút: làm bài nộp mà không nhìn mẫu.</li>
+    <li>Cuối tuần, 15 phút: tự chấm, ghi một lỗi cần sửa cho tuần sau.</li>
+  </ol>
+  <p>Dụng cụ ban đầu: giấy A4, bút chì HB và 2B, thước 30 cm, bút line đen. Từ tuần 11 thêm màu nước hoặc marker. iPad không bắt buộc.</p>
+  <div id="stages"></div>
+  <noscript><p>Trang cần JavaScript để hiện giáo trình.</p></noscript>
+</section>
+<section id="cham-bai" class="exam">
+  <h2>Tự chấm bài</h2>
+  <p class="lead">Chấm mỗi dòng từ 0 đến 2 điểm. Đạt 8/10 và không có dòng nào 0 điểm thì sang giai đoạn sau.</p>
+  <div class="exam-grid">
+    <form id="score"></form>
+    <div class="mark" aria-live="polite"><div><b>Điểm</b><output id="total"></output></div><div><b>Lời phê</b><p id="remark"></p></div></div>
+  </div>
+</section>
+<section id="kich-thuoc" class="sheet">
+  <h2>Kích thước cần nhớ</h2>
+  <p class="lead">Số gần đúng để phác thảo. Luôn đo đồ thuê và hỏi quy định của địa điểm trước khi chốt.</p>
+  <dl class="dims">
+    <div><dt>Bàn tròn 8 người</dt><dd>đường kính 150 cm</dd></div>
+    <div><dt>Bàn tròn 10 người</dt><dd>đường kính 180 cm</dd></div>
+    <div><dt>Bàn tiệc</dt><dd>cao 75 cm</dd></div>
+    <div><dt>Mặt ghế</dt><dd>cao 45 cm</dd></div>
+    <div><dt>Giữa hai mép bàn tròn</dt><dd>150 cm trở lên</dd></div>
+    <div><dt>Lối đi làm lễ</dt><dd>rộng 150 cm</dd></div>
+    <div><dt>Cổng hoa</dt><dd>cao 220 đến 240 cm, rộng 150 đến 200 cm</dd></div>
+    <div><dt>Centerpiece thấp</dt><dd>dưới 35 cm để khách nhìn thấy nhau</dd></div>
+    <div><dt>Centerpiece cao</dt><dd>cụm hoa bắt đầu từ trên 60 cm</dd></div>
+  </dl>
+</section>
+<section id="nguon" class="sheet">
+  <h2>Nguồn học miễn phí</h2>
+  <ul class="links">
+    <li><a href="https://drawabox.com">Drawabox</a> cho giai đoạn 1: bài tập nét và hình khối. Học thêm phối cảnh bằng video.</li>
+    <li>YouTube cho giai đoạn 2, tìm <a href="https://www.youtube.com/results?search_query=loose+watercolor+flowers">loose watercolor flowers</a>, <a href="https://www.youtube.com/results?search_query=how+to+draw+drapery">how to draw drapery</a>, <a href="https://www.youtube.com/results?search_query=wedding+stage+sketch">wedding stage sketch</a>.</li>
+    <li>Pinterest để tìm tư liệu và Canva bản miễn phí để dàn trang cho giai đoạn 3.</li>
+    <li><a href="https://www.sketchup.com/free">SketchUp Free</a> và <a href="https://learn.sketchup.com">SketchUp Campus</a> cho giai đoạn 4.</li>
+    <li>Đi phụ việc thật, hỏi tiệm hoa và nhà cho thuê đồ cho giai đoạn 5.</li>
+  </ul>
+</section>
+</main>
+<footer><p>Tiến độ và điểm chỉ lưu trên trình duyệt này.</p><button id="reset" type="button">Xóa tiến độ</button></footer>
+<script src="data.js"></script><script src="app.js"></script>
+</body>
+</html>

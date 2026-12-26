@@ -1,0 +1,71 @@
+// Nội dung giáo trình. Sửa chữ ở đây, trang sẽ tự cập nhật.
+// Mỗi tuần: [học gì, bài nộp]
+window.STAGES = [
+  { name: "Vẽ nền tảng", goal: "Vẽ được một không gian trông có chiều sâu thật. Chưa cần đẹp, chỉ cần đúng.",
+    result: "Một phòng tiệc đúng phối cảnh, có người và bàn ghế",
+    weeks: [
+      ["Đường thẳng, elip, hình hộp, hình trụ", "2 trang nét, 20 hộp, 20 trụ"],
+      ["Phối cảnh 1 điểm tụ, đường chân trời", "3 phòng trống với 3 vị trí điểm tụ"],
+      ["Chia khoảng cách đều theo chiều sâu", "Lối đi có 6 hàng ghế nhỏ dần"],
+      ["Bàn tròn, bàn dài, ghế, tỷ lệ người", "Phòng có 6 bàn và 3 người đứng"],
+      ["Phối cảnh 2 điểm tụ", "Bàn bánh cưới nhìn từ góc"],
+      ["Nguồn sáng, bóng đổ, 3 mức đậm nhạt", "Phòng tiệc hoàn chỉnh, có bóng"]],
+    notes: [["Lỗi hay gặp", "Mặt bàn ở xa phải dẹt hơn bàn ở gần. Đầu của những người đứng cao ngang tầm mắt đều nằm trên đường chân trời, dù họ gần hay xa."]] },
+  { name: "Vẽ từng món decor", goal: "Có một \"từ điển hình\" trong tay để ghép thành bất kỳ backdrop nào.",
+    result: "Sổ mẫu 30 món và 3 backdrop có màu",
+    weeks: [
+      ["Hoa: hồng, cúc, lan, sen, cẩm tú cầu", "5 loại, mỗi loại 3 góc nhìn"],
+      ["Lá, cành, cụm hoa to nhỏ xen kẽ", "4 centerpiece cao và thấp"],
+      ["Vải: rủ, căng, buộc, khăn bàn", "1 cổng vải, 1 trần vải"],
+      ["Nến, đèn dây, đèn chùm, đèn lồng", "1 góc tiệc buổi tối"],
+      ["Vòng màu, sắc độ, phối 3 đến 5 màu", "1 backdrop với 3 bảng màu"],
+      ["Chất liệu: gỗ, kính, kim loại, lụa, mây tre", "6 ô chất liệu"],
+      ["Bàn gia tiên, chữ hỷ, mâm quả, cổng cưới", "1 backdrop Việt, 1 Âu, 1 kết hợp"]],
+    notes: [["Phối màu", "60% màu nền, 30% màu phụ, 10% màu nhấn."],
+            ["Vẽ cụm hoa", "Đặt 1 đến 3 bông lớn trước, rồi hoa vừa, cuối cùng mới đến lá và hoa nhỏ."]] },
+  { name: "Thiết kế concept", goal: "Biến câu chuyện của cặp đôi thành một ý tưởng xuyên suốt, thay vì ghép các món đẹp cạnh nhau.",
+    result: "Một bộ concept có moodboard và 3 phối cảnh",
+    weeks: [
+      ["Phỏng vấn cặp đôi, viết brief", "Brief 1 trang từ một người bạn thật"],
+      ["Tìm tư liệu, moodboard", "2 moodboard khác hướng cho cùng brief"],
+      ["Chọn motif, chất liệu, bảng màu", "1 trang ngôn ngữ thiết kế"],
+      ["Bố cục: điểm nhấn, cân bằng, khoảng trống", "9 phác thảo nhỏ, chọn 1"],
+      ["Vẽ các khu: đón khách, lễ, tiệc, bánh", "3 phối cảnh cùng phong cách"],
+      ["Trình bày và nhận góp ý", "Bộ concept 8 đến 10 trang"]],
+    notes: [["Brief cần có", "Ngày và giờ, số khách, địa điểm, ngân sách, nghi lễ, 3 từ mô tả cảm giác mong muốn, điều không muốn thấy."],
+            ["Phép thử", "Che tên cặp đôi đi, người thân có nhận ra đó là đám cưới của họ không? Nếu không, ý tưởng còn quá chung."]] },
+  { name: "Mặt bằng và 3D", goal: "Chứng minh thiết kế đặt vừa địa điểm thật và khách đi lại được.",
+    result: "Mặt bằng đúng tỷ lệ và mô hình SketchUp",
+    weeks: [
+      ["Đo địa điểm, vẽ tay mặt bằng 1:50", "Mặt bằng một phòng thật, có cửa và ổ điện"],
+      ["Xếp bàn, lối đi, sân khấu", "2 phương án cho 50 khách"],
+      ["SketchUp: vẽ, đẩy khối, nhóm, đo", "Phòng trống đúng kích thước"],
+      ["Dựng backdrop, bục, bàn tiệc", "Sân khấu và 1 bàn hoàn chỉnh"],
+      ["Vật liệu, góc nhìn, ánh sáng", "3 góc nhìn xuất ra ảnh"],
+      ["Bản vẽ kỹ thuật backdrop", "Mặt đứng ghi kích thước và vật liệu"]],
+    notes: [["Khi khảo sát, đo", "Chiều cao trần, chiều rộng cửa giao hàng, vị trí ổ điện, cột, lối thoát hiểm."],
+            ["Hỏi địa điểm", "Giờ được vào dựng, giờ phải dọn, những gì bị cấm."]] },
+  { name: "Vật liệu và thi công", goal: "Biết bản vẽ sẽ được làm bằng gì, tốn bao nhiêu và ai làm. Giai đoạn này phải thực hành ngoài đời.",
+    result: "Một góc decor thật, kèm dự toán",
+    weeks: [
+      ["Khung, bục, vải, vật liệu phổ biến", "Bảng vật liệu cho 1 backdrop"],
+      ["Cắm hoa thật, chọn hoa theo mùa", "1 centerpiece và 1 cụm hoa cổng"],
+      ["Dự toán, thuê hay mua, phần dự phòng", "Dự toán 1 backdrop và 6 bàn"],
+      ["Tìm nhà cung cấp, hỏi giá", "So sánh 3 báo giá cùng yêu cầu"],
+      ["Lịch dựng, phân công, đóng gói, dọn", "Lịch dựng theo từng 30 phút"],
+      ["Dựng thử", "1 góc decor thật rộng 2 m, có ảnh"]],
+    notes: [["Đi làm thật", "Xin đi phụ ít nhất 2 đám cưới với một decorator hoặc wedding planner."],
+            ["Dự toán gồm", "Vật liệu, hoa, đồ thuê, vận chuyển, nhân công dựng và dọn, công thiết kế, cộng 10% đến 15% dự phòng."],
+            ["Cần thợ chuyên môn", "Khung cao, đồ treo trần, điện và tải trọng gió phải do người có chuyên môn thiết kế và kiểm tra. Hỏi địa điểm về nến, vật liệu chống cháy và bảo hiểm trước khi chốt. Không bao giờ che lối thoát hiểm.", "warn"]] },
+  { name: "Dự án trọn gói", goal: "Làm trọn một đám cưới 50 khách, từ brief đến ngày dọn. Dùng một địa điểm có thật, kể cả khi đám cưới là giả định.",
+    result: "Hồ sơ decor đầy đủ cho một đám cưới 50 khách",
+    weeks: [
+      ["Brief, khảo sát, moodboard", "Hướng thiết kế đã chốt"],
+      ["Phác thảo và phối cảnh", "4 phối cảnh màu"],
+      ["Mặt bằng, 3D, bản vẽ kỹ thuật", "Bộ bản vẽ có kích thước"],
+      ["Vật liệu, báo giá, lịch dựng", "Dự toán và kế hoạch ngày dựng"],
+      ["Trình bày, sửa, đưa vào portfolio", "Hồ sơ hoàn chỉnh"]],
+    notes: [["Sau tuần 36", "Nhận một đám cưới nhỏ thật cùng người có kinh nghiệm trước khi tự chịu trách nhiệm toàn bộ."]] }
+];
+window.DOSSIER = ["Brief và moodboard", "Bảng màu, motif, chất liệu", "4 phối cảnh: đón khách, lễ, bàn gia tiên hoặc sân khấu, bàn tiệc", "Mặt bằng 1:50 có lối đi và ổ điện", "Mặt đứng backdrop ghi kích thước", "Danh sách vật liệu và hoa kèm số lượng", "Dự toán có dự phòng", "Lịch dựng, lịch dọn, danh bạ nhà cung cấp", "Phương án B cho mưa, gió hoặc thiếu hoa"];
+window.CRITERIA = [["Phối cảnh", "Các cạnh chạy sâu gặp nhau đúng điểm tụ"], ["Tỷ lệ", "Người, bàn, cổng hợp kích thước với nhau"], ["Bố cục", "Nhìn 3 giây là biết điểm nhấn ở đâu"], ["Màu và ánh sáng", "Bảng màu nhất quán, bóng cùng một hướng"], ["Làm được thật", "Nói được món đó làm bằng gì và gắn vào đâu"]];

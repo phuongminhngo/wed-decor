@@ -1,0 +1,96 @@
+@font-face{font-family:"Playwrite VN";font-display:swap;src:url(fonts/playwrite-vn-latin-400-normal.woff2) format("woff2");unicode-range:U+D,U+20-7E,U+A0-FF,U+300-301,U+303,U+309,U+323,U+2009-2026}
+@font-face{font-family:"Playwrite VN";font-display:swap;src:url(fonts/playwrite-vn-extra-400-normal.woff2) format("woff2");unicode-range:U+100-17E,U+1A0-1A1,U+1AF-1B0,U+302,U+306,U+31B,U+1EA0-1EF9}
+@font-face{font-family:"Be Vietnam Pro";font-display:swap;font-weight:400;src:url(fonts/be-vietnam-pro-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-display:swap;font-weight:400;src:url(fonts/be-vietnam-pro-vietnamese-400-normal.woff2) format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+1EA0-1EF9,U+20AB}
+@font-face{font-family:"Be Vietnam Pro";font-display:swap;font-weight:600;src:url(fonts/be-vietnam-pro-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Be Vietnam Pro";font-display:swap;font-weight:600;src:url(fonts/be-vietnam-pro-vietnamese-600-normal.woff2) format("woff2");unicode-range:U+102-103,U+110-111,U+128-129,U+168-169,U+1A0-1A1,U+1AF-1B0,U+300-301,U+303-304,U+308-309,U+323,U+1EA0-1EF9,U+20AB}
+:root{--ink:#43278f;--text:#2a2146;--red:#c81e2d;--pink:#f7c6d3;--butter:#fbe59a;--blue:#cfe3f6;--grid:#dcd5f0;--m:clamp(3.2rem,11vw,9rem);--pad:clamp(1rem,4vw,3.5rem)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+body{margin:0;background:#fff;color:var(--text);font:400 1.0625rem/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+h1,h2,.stage h3{font-family:"Playwrite VN",cursive;font-weight:400;color:var(--ink);text-wrap:balance}
+h1{font-size:clamp(1.75rem,4.2vw,3rem);line-height:1.75;margin:0}
+h2{font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.8;margin:0 0 .8rem}
+h3{font-size:1.0625rem;margin:2rem 0 .4rem}
+p{margin:0 0 1rem;max-width:62ch}
+a{color:var(--ink);text-underline-offset:.2em}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+button{font:inherit;color:inherit;cursor:pointer}
+.skip{position:absolute;left:-99rem}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:9}
+.cover{background:var(--pink);padding:clamp(1.5rem,5vw,4rem) var(--pad) 1rem}
+.plate{background:#fff;border:2px solid var(--ink);outline:1px solid var(--ink);outline-offset:-9px;max-width:49rem;margin:0 auto;padding:clamp(1.5rem,4vw,2.8rem);text-align:center}
+.plate p{margin:1.3rem auto 1.4rem;max-width:46ch}
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:600;padding:.65rem 1.4rem}
+.btn:hover{background:var(--red)}
+.cover nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.6rem;margin-top:1.3rem}
+.cover nav a{padding:.55rem 0}
+.lesson{display:grid;grid-template-columns:minmax(16rem,21rem) 1fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;padding:clamp(2rem,5vw,4rem) var(--pad);background:var(--blue)}
+.lesson h2{font-size:clamp(1.35rem,2.3vw,1.75rem)}
+.lesson #cap{min-height:6.6em}
+.steps{display:flex;flex-wrap:wrap;gap:.4rem}
+.steps button{min-height:44px;padding:.35rem .85rem;background:#fff;border:1.5px solid var(--ink)}
+.steps button[aria-pressed=true]{background:var(--ink);color:#fff}
+.paper{border:1.5px solid var(--ink);background-color:#fff;background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:16px 16px;min-width:0}
+#room{display:block;width:100%;height:auto}
+#room g{stroke:var(--ink);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;fill:none}
+#room .guide{stroke:var(--red);stroke-width:1.2;stroke-dasharray:6 6}
+#vp{cursor:grab;touch-action:none;outline:none}#vp:active{cursor:grabbing}
+#vp .hit{fill:transparent;stroke:none}#vp .dot{fill:var(--red);stroke:#fff;stroke-width:3}#vp .ring{fill:none;stroke:var(--red);stroke-width:1.5}
+#vp:focus-visible .ring{stroke-width:5}
+.sheet{position:relative;padding:clamp(2.5rem,6vw,5rem) var(--pad) clamp(2rem,4vw,3rem) calc(var(--m) + 1.6rem)}
+.sheet::before{content:"";position:absolute;inset:0 auto 0 var(--m);width:2px;background:var(--red);opacity:.65}
+.lead{font-size:1.15rem}
+.progress p{font-weight:600;margin-bottom:.5rem}
+.cells{display:flex;flex-wrap:wrap;gap:.5rem .8rem}
+.cells div{display:flex}
+.cells a{width:1.9rem;height:1.9rem;display:grid;place-items:center;border:1px solid var(--ink);margin-left:-1px;font-size:.8rem;text-decoration:none}
+.cells a.done{background:var(--butter);font-weight:600}
+.cells a.next{background:var(--red);color:#fff;border-color:var(--red)}
+.routine{padding-left:1.3rem;margin:0 0 1rem;max-width:62ch}
+.stage{position:relative;margin-top:3.2rem;max-width:62rem}
+.stage h3{font-size:clamp(1.3rem,2.4vw,1.65rem);line-height:1.8;margin:0 0 .6rem}
+.no{position:absolute;right:calc(100% + 1.6rem);width:calc(var(--m) - .6rem);padding-right:.6rem;text-align:right;color:var(--red);font-family:"Playwrite VN",cursive}
+.stage h3 .no{font-size:clamp(1.3rem,3.4vw,2.2rem);line-height:1.35}
+.weeks{list-style:none;padding:0;margin:1rem 0}
+.weeks li{position:relative;border-top:1px solid var(--grid);scroll-margin-top:4rem}
+.weeks li:last-child{border-bottom:1px solid var(--grid)}
+.weeks .no{font:400 .95rem/1.65 "Be Vietnam Pro",sans-serif;top:.8rem}
+.weeks label{display:grid;grid-template-columns:1.5rem 1.15fr 1fr;gap:.2rem 1rem;padding:.8rem 0;cursor:pointer}
+.weeks label:hover{background:#f6f3fd}
+input[type=checkbox]{appearance:none;width:1.4rem;height:1.4rem;margin:.15rem 0 0;border:1.5px solid var(--ink);background:#fff;cursor:pointer;flex:none}
+input[type=checkbox]:checked{background:center/90% no-repeat url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 11l5 5L18 3' fill='none' stroke='%23c81e2d' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") #fff}
+.what{font-weight:600}
+.out{display:block}
+.colhead{display:grid;grid-template-columns:1.5rem 1.15fr 1fr;gap:1rem;font-size:.9rem;margin:1rem 0 -.7rem}
+.result{background:var(--butter);padding:.7rem 1rem;max-width:none}
+.note{padding-left:0;max-width:62ch}
+.warn{border:2px solid var(--red);padding:.8rem 1rem}
+.warn b{color:var(--red)}
+.dossier{list-style:none;padding:0}.dossier label{display:flex;gap:.8rem;padding:.4rem 0;cursor:pointer}
+.exam{background:var(--pink);padding:clamp(2.5rem,6vw,5rem) var(--pad)}
+.exam-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;max-width:68rem;align-items:start}
+#score{background:#fff;border:1.5px solid var(--ink);padding:0 1.2rem}
+fieldset{border:0;border-bottom:1px solid var(--grid);margin:0;padding:1rem 0;display:flex;justify-content:space-between;align-items:center;gap:1rem}
+fieldset:last-child{border:0}
+fieldset p{margin:0}
+.pts{display:flex;flex:none}
+.pts label{position:relative;cursor:pointer}
+.pts input{position:absolute;inset:0;opacity:0;width:100%;height:100%;margin:0;cursor:pointer}
+.pts span{display:grid;place-items:center;width:44px;height:44px;border:1.5px solid var(--ink);margin-left:-1.5px}
+.pts input:checked+span{background:var(--ink);color:#fff;font-weight:600}
+.pts input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px;z-index:1;position:relative}
+.mark{display:grid;grid-template-columns:8.5rem 1fr;background:#fff;border:1.5px solid var(--ink)}
+.mark>div{padding:.8rem 1rem;min-height:11rem}.mark>div+div{border-left:1.5px solid var(--ink)}
+.mark output{display:block;font:400 2.5rem/2 "Playwrite VN",cursive;color:var(--red)}
+.mark p{color:var(--red);margin:.5rem 0 0}
+.dims{margin:1.5rem 0 0;max-width:52rem}
+.dims div{display:grid;grid-template-columns:1fr 1.3fr;gap:1rem;padding:.65rem 0;border-top:1px solid var(--grid)}
+.dims dt{font-weight:600}.dims dd{margin:0}
+.links{padding-left:1.2rem;max-width:64ch}.links li{margin-bottom:.7rem}
+footer{background:var(--ink);color:#fff;padding:1.6rem var(--pad);display:flex;flex-wrap:wrap;gap:1rem;justify-content:space-between;align-items:center}
+footer p{margin:0}footer button{background:none;border:1.5px solid #fff;color:#fff;padding:.55rem 1rem}
+footer :focus-visible{outline-color:#fff}
+@media(max-width:820px){.lesson,.exam-grid{grid-template-columns:1fr}.lesson #cap{min-height:0}.paper{order:-1}}
+@media(max-width:600px){:root{--m:2.7rem;--pad:1rem}.sheet{padding-left:3.6rem}.no{right:calc(100% + .9rem);width:2.6rem;padding-right:.4rem}.weeks label{grid-template-columns:1.5rem 1fr}.out{grid-column:2}.colhead{display:none}.dims div{grid-template-columns:1fr;gap:0}.mark{grid-template-columns:7rem 1fr}fieldset{align-items:flex-start;flex-direction:column}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.lesson,.cover nav,.exam,footer,.btn{display:none}}
