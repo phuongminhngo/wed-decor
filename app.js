@@ -18,6 +18,11 @@ STAGES.forEach((s, i) => {
     box.onchange = () => { box.checked ? state.weeks[n] = 1 : delete state.weeks[n]; save(); progress(); };
     list.append(el("li", { id: "tuan-" + n }, el("span", { className: "no", textContent: n }),
       el("label", {}, box, el("span", { className: "what", textContent: what }), el("span", { className: "out", textContent: out }))));
+    if (SAMPLES[n]) {
+      const d = el("details", { className: "sample" }, el("summary", { textContent: "Xem mẫu vẽ" })), body = el("div");
+      d.ontoggle = () => { if (d.open && !body.innerHTML) body.innerHTML = renderSample(n); };
+      d.append(body); list.lastChild.append(d);
+    }
     const a = el("a", { href: "#tuan-" + n, textContent: n }); a.dataset.n = n; group.append(a);
   });
   $("cells").append(group);
@@ -46,6 +51,10 @@ function progress() {
   $("resume").href = next ? "#tuan-" + next : "#giai-doan-6";
 }
 progress();
+{ // mở sẵn mẫu của tuần đang học
+  const now = document.querySelector("#cells .next"), d = now && document.querySelector(`#tuan-${now.dataset.n} details`);
+  if (d) d.open = true;
+}
 
 /* Chấm bài */
 CRITERIA.forEach(([name, ok], i) => {
